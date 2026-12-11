@@ -1,8 +1,8 @@
-# Power360
+# Fox360
 
-**Power360** is an Xbox 360 emulator forked from the open-source **Xenia** project.
+**Fox360** is an Xbox 360 emulator forked from the open-source **Xenia** project.
 
-> **Note:** Power360 is a fork of [Xenia](https://github.com/xenia-project/xenia) and builds upon its original research and emulation architecture.
+> **Note:** Fox360 is a fork of [Xenia](https://github.com/xenia-project/xenia) and builds upon its original research and emulation architecture.
 
 ## Key Focus Areas
 * **Performance & Optimization:** Incremental improvements targeting smoother gameplay, better frame pacing, and modern hardware utilization.
@@ -17,7 +17,7 @@
 *(Optional: Add sections for configuration options, keyboard/controller shortcuts, or known issues here.)*
 
 ## Building from Source
-To build Power360 locally:
+To build Fox360 locally:
 1. Clone the repository with submodules:
    ```bash
    git clone --recursive [https://github.com/YOUR_USERNAME/power360.git](https://github.com/YOUR_USERNAME/power360.git)
